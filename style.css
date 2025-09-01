@@ -1,0 +1,108 @@
+css {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: beige;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+header {
+  background: #333;
+  padding: 1rem 0;
+  width: 100%;
+  text-align: center;
+}
+nav ul {
+  margin: 0 15px;
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: aliceblue;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a:hover {
+  color: #000;
+}
+.section h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+.section p {
+  max-width: 700px;
+  margin: 0 auto 20px;
+  text-align: justify;
+}
+
+.projects {
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-top: 20px;
+  justify-content: center;
+}
+.project img {
+  max-width: 120px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  padding: 2px;
+  margin: 0 auto 10px;
+  display: block;
+  position: fixed;
+  text-align: center;
+  flex: 1;
+  box-sizing: border-box;
+}
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+form button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+form textarea {
+  height: 45px;
+  resize: none;
+}
+form button {
+  background: #fff;
+  color: aqua;
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
+}
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  width: 100%;
+}
